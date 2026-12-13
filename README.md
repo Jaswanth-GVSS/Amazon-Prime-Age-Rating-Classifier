@@ -15,8 +15,8 @@ Amazon-Prime-Movies-and-Shows/
 |-- notebooks/               # Exploratory Data Analysis (EDA) & experiments
 |-- src/
 
-|   |-- train.py             # Leak-free preprocessing, tuning, evaluation & pickle export
-|   `-- predict.py           # Inference script for unseen titles
+|   |-- train.ipynb             # Leak-free preprocessing, tuning, evaluation & pickle export
+|   |-- predict.ipynb           # Inference script for unseen titles
 |-- requirements.txt
 `-- README.md
 Use code with caution.
